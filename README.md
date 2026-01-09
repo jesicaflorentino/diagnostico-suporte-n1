@@ -1,8 +1,8 @@
-\# Diagnóstico no Suporte N1: por que pular essa etapa custa caro
+# Diagnóstico no Suporte N1: por que pular essa etapa custa caro
 
 
 
-\## Contexto
+## Contexto
 
 
 
@@ -32,15 +32,15 @@ O diagnóstico existe justamente para evitar esse ciclo.
 
 
 
-\## Diagnóstico não corrige problemas — orienta decisões
+## Diagnóstico não corrige problemas — orienta decisões
 
 
 
-Ferramentas de diagnóstico, como o \*\*dxdiag\*\*, não têm como objetivo “consertar” nada.
+Ferramentas de diagnóstico, como o **dxdiag**, não têm como objetivo “consertar” nada.
 
 
 
-Elas servem para \*\*coletar informações técnicas confiáveis\*\*, como:
+Elas servem para **coletar informações técnicas confiáveis**, como:
 
 \- Versão do sistema operacional
 
@@ -52,7 +52,7 @@ Elas servem para \*\*coletar informações técnicas confiáveis\*\*, como:
 
 
 
-Esses dados permitem que o atendente \*\*decida melhor antes de agir\*\*, em vez de aplicar soluções genéricas.
+Esses dados permitem que o atendente **decida melhor antes de agir**, em vez de aplicar soluções genéricas.
 
 
 
@@ -60,7 +60,7 @@ Esses dados permitem que o atendente \*\*decida melhor antes de agir\*\*, em vez
 
 
 
-\## Benefícios diretos de diagnosticar antes de agir
+## Benefícios diretos de diagnosticar antes de agir
 
 
 
@@ -86,33 +86,33 @@ Diagnóstico bem feito reduz tentativa e erro.
 
 
 
-\## Situação prática (comum no dia a dia)
+## Situação prática (comum no dia a dia)
 
 
 
-\*\*Relato do usuário:\*\*  
+**Relato do usuário:**  
 
 > “Meu computador está lento.”
 
 
 
-\*\*Ação de diagnóstico:\*\*  
+**Ação de diagnóstico:**  
 
 Verificação do ambiente com dxdiag.
 
 
 
-\*\*Resultado encontrado:\*\*  
+**Resultado encontrado:**  
 
 Driver gráfico desatualizado.
 
 
 
-\*\*Conclusão:\*\*  
+**Conclusão:**  
 
 O problema não estava no sistema como um todo, nem em aplicativos específicos.  
 
-Era o \*\*contexto do ambiente\*\*, mais especificamente o driver de vídeo.
+Era o **contexto do ambiente**, mais especificamente o driver de vídeo.
 
 
 
@@ -130,7 +130,7 @@ Sem diagnóstico, a tendência seria:
 
 
 
-\## Diagnóstico é parte do trabalho, não atraso
+## Diagnóstico é parte do trabalho, não atraso
 
 
 
@@ -158,20 +158,14 @@ Diagnóstico não é perda de tempo.
 
 
 
-\## Observação final
+## Observação final
 
 
 
-Este material faz parte de estudos e simulações voltados ao \*\*Suporte Técnico N1\*\*, com foco em:
+Este material faz parte de estudos e simulações voltados ao **Suporte Técnico N1**, com foco em:
 
 \- Raciocínio técnico
 
 \- Organização de atendimento
 
 \- Boas práticas de diagnóstico em ambientes Windows
-
-
-
-
-
-
