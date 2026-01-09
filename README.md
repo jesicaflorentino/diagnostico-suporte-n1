@@ -36,11 +36,11 @@ O diagnóstico existe justamente para evitar esse ciclo.
 
 
 
-Ferramentas de diagnóstico, como o \*\*dxdiag\*\*, não têm como objetivo “consertar” nada.
+Ferramentas de diagnóstico, como o **dxdiag**, não têm como objetivo “consertar” nada.
 
 
 
-Elas servem para \*\*coletar informações técnicas confiáveis\*\*, como:
+Elas servem para **coletar informações técnicas confiáveis**, como:
 
 \- Versão do sistema operacional
 
@@ -52,7 +52,7 @@ Elas servem para \*\*coletar informações técnicas confiáveis\*\*, como:
 
 
 
-Esses dados permitem que o atendente \*\*decida melhor antes de agir\*\*, em vez de aplicar soluções genéricas.
+Esses dados permitem que o atendente **decida melhor antes de agir**, em vez de aplicar soluções genéricas.
 
 
 
@@ -90,19 +90,19 @@ Diagnóstico bem feito reduz tentativa e erro.
 
 
 
-\*\*Relato do usuário:\*\*  
+**Relato do usuário:**  
 
 > “Meu computador está lento.”
 
 
 
-\*\*Ação de diagnóstico:\*\*  
+**Ação de diagnóstico:**  
 
 Verificação do ambiente com dxdiag.
 
 
 
-\*\*Resultado encontrado:\*\*  
+**Resultado encontrado:**  
 
 Driver gráfico desatualizado.
 
